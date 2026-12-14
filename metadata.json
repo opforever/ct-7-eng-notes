@@ -1,0 +1,6 @@
+{
+  "name": "FBISE English Theory Mastery",
+  "description": "Complete FBISE HSSC English theory study platform covering Unit 10, Idioms 131-150, Letters, Reports, Paragraphs, Grammar, and a full 100-mark solved model paper with interactive explanations and PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
